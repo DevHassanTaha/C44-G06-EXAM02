@@ -1,0 +1,14 @@
+C:\Users\Js\Downloads\c#\Examoop\Examoop\bin\Debug\net8.0\Examoop.exe
+C:\Users\Js\Downloads\c#\Examoop\Examoop\bin\Debug\net8.0\Examoop.deps.json
+C:\Users\Js\Downloads\c#\Examoop\Examoop\bin\Debug\net8.0\Examoop.runtimeconfig.json
+C:\Users\Js\Downloads\c#\Examoop\Examoop\bin\Debug\net8.0\Examoop.dll
+C:\Users\Js\Downloads\c#\Examoop\Examoop\bin\Debug\net8.0\Examoop.pdb
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\Examoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\Examoop.AssemblyInfoInputs.cache
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\Examoop.AssemblyInfo.cs
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\Examoop.csproj.CoreCompileInputs.cache
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\Examoop.dll
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\refint\Examoop.dll
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\Examoop.pdb
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\Examoop.genruntimeconfig.cache
+C:\Users\Js\Downloads\c#\Examoop\Examoop\obj\Debug\net8.0\ref\Examoop.dll
